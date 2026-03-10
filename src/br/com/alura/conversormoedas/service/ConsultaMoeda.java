@@ -1,6 +1,6 @@
-package br.com.alura.conversor.service;
+package br.com.alura.conversormoedas.service;
 
-import br.com.alura.conversor.model.Moeda;
+import br.com.alura.conversormoedas.model.Moeda;
 import com.google.gson.Gson;
 import java.net.URI;
 import java.net.http.HttpClient;

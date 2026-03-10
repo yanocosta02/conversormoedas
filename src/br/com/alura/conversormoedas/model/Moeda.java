@@ -1,4 +1,6 @@
 package br.com.alura.conversormoedas.model;
 
-public record Moeda() {
+import java.util.Map;
+
+public record Moeda(String base_code, Map<String, Double> conversion_rates) {
 }
